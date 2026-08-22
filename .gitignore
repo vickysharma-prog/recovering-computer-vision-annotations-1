@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- project-specific ---
+# downloaded imagery caches (regenerate with scripts/build_benchmark.py)
+data/fixtures/pairs/
+data/cache/
+# large intermediates
+results/dataset_scaled/chunks/
+results/labelling/
+# model checkpoints
+*.ckpt
+*.pt
