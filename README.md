@@ -286,7 +286,6 @@ scripts/            benchmark builders, evaluation harnesses, figure generators
 tests/              176 tests
 data/labels/        1,648 hand-labelled dots across 12 frames
 results/dataset*/   the exported DeepForest annotations
-blog/               the six-part write-up of this project
 notebook/           Colab notebooks for the training runs
 docs/learnings.md   what went wrong and why
 ```
@@ -373,7 +372,6 @@ Full list with root causes: [docs/learnings.md](docs/learnings.md).
 | [`docs/learnings.md`](docs/learnings.md) | Every dead end, with its root cause |
 | [`docs/training_analysis.md`](docs/training_analysis.md) | The training run in full |
 | [`docs/labelling_findings.md`](docs/labelling_findings.md) | How the hand-labelled ground truth was built |
-| [`blog/`](blog/) | The six-part write-up of the project |
 
 ## Read more
 
